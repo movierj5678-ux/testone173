@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ไลฟ์สดของฉัน | My Live Stream</title>
+    <!-- โหลด Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* ใช้ฟอนต์ Inter (เป็นส่วนหนึ่งของ Tailwind default) */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">
+                <!-- ใส่ชื่อช่องหรือชื่อของคุณที่นี่ -->
+                My Channel
+            </div>
+            <div class="space-x-4">
+                <a href="#live" class="text-gray-600 hover:text-blue-600 font-medium">ไลฟ์สด</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 font-medium">เกี่ยวกับ</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- ส่วนของไลฟ์สด -->
+        <section id="live" class="mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-center mb-6">
+                <span class="text-red-600">🔴</span> LIVE: ชมไลฟ์สดตอนนี้!
+            </h1>
+
+            <!-- 
+                !!! สำคัญ !!!
+                กล่องสำหรับวางโค้ดไลฟ์สดของคุณ
+
+                วิธีใช้:
+                1. ไปที่บริการไลฟ์สดของคุณ (YouTube, Facebook, Twitch)
+                2. ในหน้าวิดีโอไลฟ์, มองหาปุ่ม "Share" (แบ่งปัน) หรือ "Embed" (ฝัง)
+                3. คัดลอกโค้ด <iframe> ที่ได้มา
+                4. ลบ <div class="placeholder-box ...">...</div> ด้านล่างนี้ทั้งหมด
+                5. วางโค้ด <iframe> ของคุณแทนที่ตรงนี้
+
+                * ตรวจสอบให้แน่ใจว่าโค้ด <iframe> ของคุณมี class="absolute top-0 left-0 w-full h-full"
+                  เพื่อให้วิดีโอเต็มพื้นที่กล่อง 16:9 ที่เตรียมไว้
+                
+                ตัวอย่างโค้ดที่จะนำมาวาง (จาก YouTube):
+                <iframe 
+                    class="absolute top-0 left-0 w-full h-full"
+                    src="https://www.youtube.com/embed/[YOUR_LIVE_VIDEO_ID]" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            -->
+
+            <!-- กล่อง 16:9 สำหรับวิดีโอ -->
+            <div class="bg-black rounded-lg shadow-xl overflow-hidden aspect-video relative">
+                
+                <!-- (Placeholder) - ให้ลบส่วนนี้ออกเมื่อวางโค้ด <iframe> จริง -->
+                <div class="placeholder-box absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center bg-gray-800 text-white p-4 text-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 mb-4 opacity-50" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4zM15 16H5V8h10v8z"/>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">พื้นที่สำหรับฝังไลฟ์สด</h3>
+                    <p class="text-gray-300">
+                        คัดลอกโค้ด <iframe> จาก YouTube, Facebook, หรือ Twitch<br>
+                        แล้วนำมาวางแทนที่กล่องนี้
+                    </p>
+                </div>
+                <!-- (สิ้นสุด Placeholder) -->
+
+            </div>
+        </section>
+
+        <!-- ส่วน "เกี่ยวกับ" -->
+        <section id="about" class="bg-white p-6 md:p-8 rounded-lg shadow-md">
+            <h2 class="text-2xl font-bold mb-4">เกี่ยวกับฉัน (About Me)</h2>
+            <p class="text-gray-700 leading-relaxed mb-4">
+                <!-- ใส่คำอธิบายเกี่ยวกับตัวคุณหรือช่องของคุณที่นี่ -->
+                สวัสดีครับ/ค่ะ! ยินดีต้อนรับสู่เว็บไซต์ไลฟ์สดของฉัน ที่นี่คุณจะได้พบกับเนื้อหาเกี่ยวกับ [บอกประเภทเนื้อหาของคุณ, เช่น การเล่นเกม, การทำอาหาร, การพูดคุย]
+                อย่าลืมกดติดตามและแชร์ให้เพื่อนๆ ด้วยนะครับ/ค่ะ!
+            </p>
+            <div class="flex space-x-4">
+                <!-- ใส่ลิงก์โซเชียลของคุณ (ถ้ามี) -->
+                <a href="#" class="text-blue-600 hover:underline">Facebook</a>
+                <a href="#" class="text-pink-600 hover:underline">Instagram</a>
+                <a href="#" class="text-blue-400 hover:underline">Twitter</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center p-6 mt-8 text-gray-500 text-sm">
+        © 2025 <!-- ใส่ชื่อของคุณที่นี่ -->. All rights reserved.
+    </footer>
+
+</body>
+</html>
